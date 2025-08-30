@@ -1,0 +1,177 @@
+E-commerce Catalog Management - User Guide
+Getting Started
+How to Login
+
+Open your web browser and go to the application URL
+You will see a login screen
+Enter the following credentials:
+
+Username: test
+Password: test
+
+
+Click "Sign in" button
+You will be redirected to the management dashboard
+
+Managing Products
+What are Products?
+Products are the main items in your catalog (e.g., "Shoes", "T-Shirt", "Hat"). Each product has:
+
+A unique name
+An automatic index number (1, 2, 3...)
+Multiple variants (different sizes, colors, etc.)
+
+Adding a New Product
+
+In the Products table, click the "+ Add Product" button (top right)
+Enter the product name
+Click "Save"
+The product will automatically get the next available index number
+
+Editing a Product
+
+Find the product in the Products table
+Click the ✏️ Edit button in the Actions column
+Change the product name
+Click "Save"
+
+Deleting a Product
+
+Find the product in the Products table
+Click the ❌ Delete button in the Actions column
+Confirm the deletion
+Important: This will also delete ALL variants of this product
+All remaining products will be automatically renumbered to maintain order (1, 2, 3...)
+
+Managing Variants
+What are Variants?
+Variants are different versions of a product (e.g., "Red Size 42", "Blue Size 44"). Each variant has:
+
+A name describing the variation
+An index number within its product (1, 2, 3...)
+A SKU Code for inventory tracking
+
+Adding a New Variant
+
+First, select a product by clicking on any row in the Products table
+In the Variants table, click the "+ Add Variant" button (top right)
+
+Note: This button is only enabled when a product is selected
+
+
+Enter the variant name (e.g., "Red Size 42")
+Click "Save"
+The variant will automatically get the next index number for that product
+
+Editing a Variant
+
+Find the variant in the Variants table
+Click the ✏️ Edit button in the Actions column
+Change the variant name
+Click "Save"
+
+Deleting a Variant
+
+Find the variant in the Variants table
+Click the ❌ Delete button in the Actions column
+Confirm the deletion
+Remaining variants in that product will be automatically renumbered
+
+Understanding SKU Codes
+What is a SKU Code?
+SKU (Stock Keeping Unit) Code is a unique identifier for each variant, automatically generated as:
+{ProductIndex}_{VariantIndex}
+Examples:
+
+Product "Shoes" (index 1) → Variant "Red 42" (index 1) → SKU Code: "1_1"
+Product "Shoes" (index 1) → Variant "Blue 44" (index 2) → SKU Code: "1_2"
+Product "T-Shirt" (index 2) → Variant "Small" (index 1) → SKU Code: "2_1"
+
+How SKU Codes Change:
+When you delete a product:
+
+Example: Delete "Shoes" (index 1)
+"T-Shirt" moves from index 2 to index 1
+All T-Shirt variants update: "2_1" becomes "1_1", "2_2" becomes "1_2"
+
+When you delete a variant:
+
+Example: Delete variant with index 1 from a product
+Remaining variants renumber: variant 2 becomes 1, variant 3 becomes 2
+SKU codes update automatically: "1_2" becomes "1_1", "1_3" becomes "1_2"
+
+Using Search, Sort, and Filter
+Searching Variants
+
+In the Variants table, find the search box at the top
+Type any part of:
+
+Variant name (e.g., "Red")
+SKU code (e.g., "1_2")
+
+
+Results filter automatically as you type
+Clear the search box to see all variants
+
+Sorting Variants
+
+Look for the sort dropdown in the Variants table header
+Choose:
+
+ASC: Sort by index from lowest to highest (1, 2, 3...)
+DESC: Sort by index from highest to lowest (3, 2, 1...)
+
+
+
+Filtering by Creator
+
+Find the "Created By" dropdown in the Variants table header
+Select a username to see only variants created by that user
+Select "All" to see variants from all users
+
+Tips for Best Results
+Product Management
+
+Use clear, descriptive product names
+Products are automatically numbered - you don't choose the index
+Deleting products is permanent and affects all variants
+
+Variant Management
+
+Always select a product first before adding variants
+Use descriptive variant names (include size, color, style, etc.)
+SKU codes are automatic - you don't need to create them
+
+Workflow Recommendations
+
+Create all your main products first
+Then add variants to each product
+Use search and filters to find specific items quickly
+Be careful with deletions - they trigger automatic reindexing
+
+Common Scenarios
+Scenario 1: Setting up a new catalog
+
+Add products: "Shoes", "T-Shirt", "Hat" (will get indices 1, 2, 3)
+Select "Shoes" and add variants: "Red 42", "Blue 44" (SKU codes: 1_1, 1_2)
+Select "T-Shirt" and add variants: "Small", "Medium" (SKU codes: 2_1, 2_2)
+
+Scenario 2: Reorganizing catalog
+
+Delete "T-Shirt" (index 2)
+"Hat" automatically becomes index 2
+Hat's variants update from "3_1" to "2_1"
+
+Scenario 3: Finding specific items
+
+Search for "1_2" to find all variants with that SKU
+Filter by creator to see who added what
+Sort by index to see variants in creation order
+
+Need Help?
+If you encounter any issues:
+
+Make sure you're logged in
+Try refreshing the page
+Check that you've selected a product before adding variants
+Remember that some actions trigger automatic reindexing
